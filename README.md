@@ -14,11 +14,11 @@ Open source tools for AI, electronic circuits and smart home automation. Portfol
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🍴 Forked [mbergo/all-rag-techniques](https://github.com/mbergo/all-rag-techniques)
-2. ⭐ Starred [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
-3. 🎉 Merged PR [#41](https://github.com/jumping2000/advancedRAG/pull/41) in [jumping2000/advancedRAG](https://github.com/jumping2000/advancedRAG)
-4. 💪 Opened PR [#41](https://github.com/jumping2000/advancedRAG/pull/41) in [jumping2000/advancedRAG](https://github.com/jumping2000/advancedRAG)
-5. ⬆️ Pushed to [jumping2000/advancedRAG](https://github.com/jumping2000/advancedRAG)
+1. ⬆️ Pushed to [jumping2000/nanobot](https://github.com/jumping2000/nanobot)
+2. 🍴 Forked [mbergo/all-rag-techniques](https://github.com/mbergo/all-rag-techniques)
+3. ⭐ Starred [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+4. 🎉 Merged PR [#41](https://github.com/jumping2000/advancedRAG/pull/41) in [jumping2000/advancedRAG](https://github.com/jumping2000/advancedRAG)
+5. 💪 Opened PR [#41](https://github.com/jumping2000/advancedRAG/pull/41) in [jumping2000/advancedRAG](https://github.com/jumping2000/advancedRAG)
 <!--END_SECTION:activity-->
 
 ---
