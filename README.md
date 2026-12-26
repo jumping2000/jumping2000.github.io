@@ -14,11 +14,11 @@ Open source tools for AI, electronic circuits and smart home automation. Portfol
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [j0sp0r/m3-cards](https://github.com/j0sp0r/m3-cards)
-2. ⭐ Starred [flatwhiteflow/flatwhite-ha](https://github.com/flatwhiteflow/flatwhite-ha)
-3. ⬆️ Pushed to [jumping2000/lightwell-osv](https://github.com/jumping2000/lightwell-osv)
-4. 🍴 Forked [project-lightwell/lightwell-osv](https://github.com/project-lightwell/lightwell-osv)
-5. ⬆️ Pushed to [jumping2000/nanobot](https://github.com/jumping2000/nanobot)
+1. 🎉 Merged PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
+2. 💪 Opened PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
+3. ⭐ Starred [j0sp0r/m3-cards](https://github.com/j0sp0r/m3-cards)
+4. ⭐ Starred [flatwhiteflow/flatwhite-ha](https://github.com/flatwhiteflow/flatwhite-ha)
+5. ⬆️ Pushed to [jumping2000/lightwell-osv](https://github.com/jumping2000/lightwell-osv)
 <!--END_SECTION:activity-->
 
 ---
