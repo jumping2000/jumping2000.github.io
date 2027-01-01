@@ -14,11 +14,11 @@ Open source tools for AI, electronic circuits and smart home automation. Portfol
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [jumping2000/picobot](https://github.com/jumping2000/picobot)
-2. 🎉 Merged PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
-3. 💪 Opened PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
-4. ⭐ Starred [j0sp0r/m3-cards](https://github.com/j0sp0r/m3-cards)
-5. ⭐ Starred [flatwhiteflow/flatwhite-ha](https://github.com/flatwhiteflow/flatwhite-ha)
+1. ⭐ Starred [easyeda/easyeda-api-skill](https://github.com/easyeda/easyeda-api-skill)
+2. ⭐ Starred [matthewthomas94/vibe-manufacturing](https://github.com/matthewthomas94/vibe-manufacturing)
+3. ⬆️ Pushed to [jumping2000/picobot](https://github.com/jumping2000/picobot)
+4. 🎉 Merged PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
+5. 💪 Opened PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
 <!--END_SECTION:activity-->
 
 ---
