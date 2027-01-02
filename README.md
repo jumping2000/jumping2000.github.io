@@ -14,11 +14,11 @@ Open source tools for AI, electronic circuits and smart home automation. Portfol
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [easyeda/easyeda-api-skill](https://github.com/easyeda/easyeda-api-skill)
-2. ⭐ Starred [matthewthomas94/vibe-manufacturing](https://github.com/matthewthomas94/vibe-manufacturing)
-3. ⬆️ Pushed to [jumping2000/picobot](https://github.com/jumping2000/picobot)
-4. 🎉 Merged PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
-5. 💪 Opened PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
+1. ⭐ Starred [slacky1965/watermeter_zed](https://github.com/slacky1965/watermeter_zed)
+2. ⭐ Starred [easyeda/easyeda-api-skill](https://github.com/easyeda/easyeda-api-skill)
+3. ⭐ Starred [matthewthomas94/vibe-manufacturing](https://github.com/matthewthomas94/vibe-manufacturing)
+4. ⬆️ Pushed to [jumping2000/picobot](https://github.com/jumping2000/picobot)
+5. 🎉 Merged PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
 <!--END_SECTION:activity-->
 
 ---
